@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="theme-color" content="#0E1018" />
+<meta name="description" content="Download AeroChat APK or use the web app — fast, private messaging with built-in games, stories, and more." />
+<meta property="og:title" content="AeroChat" />
+<meta property="og:description" content="A small, fast room for you and your people." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<title>AeroChat — Download</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0E1018;
+  --surface: #161926;
+  --surface-2: #1E2233;
+  --surface-3: #262B40;
+  --border: #2A2F45;
+  --text: #EDEFF7;
+  --text-muted: #8890A6;
+  --accent: #4FD1FF;
+  --violet: #8B7CFF;
+  --online: #3ECF8E;
+  --danger: #FF6B81;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  background:
+    radial-gradient(60% 50% at 15% 10%, rgba(79, 209, 255, 0.08), transparent 60%),
+    radial-gradient(55% 45% at 90% 90%, rgba(139, 124, 255, 0.08), transparent 60%),
+    var(--bg);
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+}
+
+/* Card */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 40px 32px;
+  box-shadow: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.logo svg {
+  width: 32px;
+  height: 32px;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.logo span {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.2px;
+}
+
+.tagline {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 16px 24px;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+  min-height: 54px;
+  font-family: inherit;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), var(--violet));
+  color: #0B0D14;
+  box-shadow: 0 4px 20px rgba(79, 209, 255, 0.25);
+}
+
+.btn-primary:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 6px 28px rgba(79, 209, 255, 0.35);
+}
+
+.btn-outline {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-outline:hover {
+  border-color: var(--accent);
+  background: var(--surface-3);
+}
+
+.btn-outline svg {
+  color: var(--accent);
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 4px 0;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* Features grid */
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 32px;
+  text-align: left;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: var(--surface-2);
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.feature:hover {
+  border-color: var(--border);
+}
+
+.feature-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  body { padding: 16px; }
+  .card { padding: 28px 20px; border-radius: 20px; }
+  .logo span { font-size: 20px; }
+  .logo svg { width: 28px; height: 28px; }
+  .tagline { font-size: 13px; margin-bottom: 24px; }
+  .btn { font-size: 14px; padding: 14px 20px; min-height: 50px; }
+  .features { grid-template-columns: 1fr; gap: 8px; }
+  .feature { padding: 10px 12px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <div class="logo">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round">
+        <path d="M24 6 L42 40 L30 40 L24 26 L18 40 L6 40 Z"/>
+      </svg>
+      <span>AeroChat</span>
+    </div>
+    <p class="tagline">A small, fast room for you and your people.<br/>Chat, share, play games — all in one place.</p>
+
+    <div class="buttons">
+      <a href="https://drive.google.com/file/d/1oS0voj8OSpacePYFSn3_8yA-tclR8NnQ/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-primary">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Download APK
+      </a>
+
+      <div class="divider">or</div>
+
+      <a href="https://scribble-reentry-overlaid.ngrok-free.dev" target="_blank" rel="noopener" class="btn btn-outline">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="2" y1="12" x2="22" y2="12"/>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        Open Web App
+      </a>
+    </div>
+
+    <div class="features">
+      <div class="feature"><span class="feature-icon">💬</span> Instant Chat</div>
+      <div class="feature"><span class="feature-icon">📸</span> Stories & Feed</div>
+      <div class="feature"><span class="feature-icon">🎮</span> Built-in Games</div>
+      <div class="feature"><span class="feature-icon">🔒</span> Private & Safe</div>
+      <div class="feature"><span class="feature-icon">🎨</span> Photo Editor</div>
+      <div class="feature"><span class="feature-icon">📞</span> Voice & Video</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2026 AeroChat</p>
+  </div>
+</div>
+</body>
+</html>
